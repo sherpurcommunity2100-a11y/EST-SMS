@@ -1,0 +1,17 @@
+{
+    "name": "telegram-bot/render-host",
+    "description": "Telegram Bot hosted on Render.com",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "chmod 666 users.json",
+            "chmod 666 error.log"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
